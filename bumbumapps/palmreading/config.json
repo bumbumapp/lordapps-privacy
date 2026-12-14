@@ -1,0 +1,15 @@
+{
+  "gms": {
+    "min_version_code": 1,
+    "latest_version_code": 1,
+    "store_url": "https://play.google.com/store/apps/details?id=com.bumbumapps.palmreading"
+  },
+  "hms": {
+    "min_version_code": 1,
+    "latest_version_code": 1,
+    "store_url": ""
+  },
+  "premium_enabled": false,
+  "interstitial_min_interval_sec": 180,
+  "rewarded_enabled": true
+}
